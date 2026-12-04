@@ -466,4 +466,9 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2026/11/raspberry-pi-wi-fi-ssh-2026raspberry-pi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2026/11/how-to-set-up-raspberry-pi-headless.html"/>
   </url>
+  <url>
+    <loc>https://tech-en.andhandworks.com/2026/12/how-to-install-node-red-on-raspberry-pi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2026/12/raspberry-pi-os-node-red-2026noobs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2026/12/how-to-install-node-red-on-raspberry-pi.html"/>
+  </url>
 </urlset>
