@@ -481,4 +481,9 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2026/12/raspberry-pi-airplay-2-2026shairport.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2026/12/how-to-turn-raspberry-pi-into-airplay-2.html"/>
   </url>
+  <url>
+    <loc>https://tech.andhandworks.com/2026/12/raspberry-pi-2026open-jtalk-mei.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2026/12/raspberry-pi-2026open-jtalk-mei.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2026/12/how-to-make-raspberry-pi-speak-japanese.html"/>
+  </url>
 </urlset>
