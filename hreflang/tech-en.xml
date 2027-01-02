@@ -491,4 +491,9 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2027/01/raspberry-pi-pc-2027touch-display-2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2027/01/how-to-turn-raspberry-pi-into-all-in.html"/>
   </url>
+  <url>
+    <loc>https://tech-en.andhandworks.com/2027/01/i-wrote-book-on-running-16-services.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tech.andhandworks.com/2027/01/16-ai-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tech-en.andhandworks.com/2027/01/i-wrote-book-on-running-16-services.html"/>
+  </url>
 </urlset>
